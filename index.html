@@ -1,11 +1,153 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!-- Tailwindcss -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="style.css" />
     <title>TechWave</title>
-</head>
-<body>
+  </head>
+  <body>
+    <header>
+      <!-- Navbar section -->
+      <section class="bg-[#1A0B2E]">
+        <nav
+          class="max-w-7xl flex justify-between mx-auto items-center p-9 text-white"
+        >
+          <div>
+            <a href="#">
+              <h2 class="text-5xl font-bold">
+                Tech<span
+                  class="bg-linear-to-b from-[#F7E93F] via-[#FB09B4] to-[#9100F8] ease-linear duration-200 bg-clip-text text-transparent"
+                  >Wave</span
+                >
+              </h2>
+            </a>
+          </div>
+          <ul class="hidden md:block md:flex lg:flex gap-8 font-medium">
+            <li>
+              <a
+                class="hover:underline decoration-[#FB09B4] decoration-2"
+                href="#"
+                >About</a
+              >
+            </li>
+            <li>
+              <a
+                class="hover:underline decoration-[#9100F8] decoration-2"
+                href="#"
+                >Episodes</a
+              >
+            </li>
+            <li>
+              <a
+                class="hover:underline decoration-[#9100F8] decoration-2"
+                href="#"
+                >Host</a
+              >
+            </li>
+          </ul>
+          <!-- btn -->
+          <button
+            class="hidden lg:block md:block bg-gradient-to-l from-[#F7E93F] via-[#FB09B4] to-[#9100F8] cursor-pointer py-3 px-4 rounded-4xl font-semibold hover:bg-gradient-to-r from-[#F7E93F] via-[#FB09B4] to-[#9100F8]"
+          >
+            Subscribe <i class="fa-solid fa-arrow-right-long"></i>
+          </button>
+          <div class="lg:hidden md:hidden">
+            <i class="fa-solid fa-bars"></i>
+          </div>
+        </nav>
+      </section>
+      <!-- banner  -->
+      <section
+        class="bg-[url(./assets/hero-bg.png)] w-full h-auto bg-cover bg-center bg-no-repeat"
+      >
+        <div
+          class="max-w-[1200px] mx-auto px-2.5 lg:px-0 text-center md:py-[100px] py-20"
+        >
+          <div
+            class="relative bg-[linear-gradient(47.64deg,#F7E93F,#FB09B4,#9100F8)] w-[280px] h-[280px] md:w-[344px] md:h-[334px] mx-auto rounded-full border-8 border-[#2A186C] flex justify-center items-center mb-10"
+          >
+            <i class="fa-solid fa-microphone text-[120px] md:text-[200px]"></i>
+            <button
+              class="animate-bounce absolute top-0 right-1 md:right-4 py-2 px-4 text-lg leading-[22px] uppercase text-[#1a0b2e] font-semibold bg-[#00ff88] rounded-full shadow-xl"
+            >
+              NEW
+            </button>
+          </div>
+          <h2
+            class="md:text-[3.75rem] font-bold md:leading-[73px] text-[40px] leading-12 text-[white]"
+          >
+            TechWave
+          </h2>
+          <p class="mt-2 mb-6 md:text-[1rem] text-[#aa9fb8]">
+            Your daily dose of tech insights, productivity hacks, and personal
+            growth
+          </p>
+          <div class="flex justify-center items-center gap-2">
+            <button
+              class="text-sm md:text-base bg-[linear-gradient(47.64deg,#F7E93F,#FB09B4,#9100F8)] py-3 px-5 rounded-full hover:opacity-90"
+            >
+              <i class="fa-brands fa-spotify"></i> Listen on Spotify
+            </button>
+            <button
+              class="border-[#00FF88] border bg-none text-sm md:text-base text-[#00FF88] py-3 px-5 hover:py-3 hover:px-5 rounded-full md:flex justify-center items-center gap-2 hover:border-white hover:text-white transition-all"
+            >
+              <i class="fa-solid fa-envelope"></i> Subscribe
+            </button>
+          </div>
+        </div>
+      </section>
+    </header>
+    <!-- main section -->
+    <main>
+      <section class="bg-[#1A0B2E]">
+        <!-- podcast section -->
+        <div class="max-w-7xl mx-auto text-white text-center">
+          <h2 class="text-5xl font-bold">About the Podcast</h2>
+          <p
+            class="mt-4 leading-8 flex flex-wrap justify-center max-w-3xl mx-auto text-[#aa9fb8]"
+          >
+            TechWave is your go-to podcast for staying ahead in the fast-paced
+            world of technology. We break down complex topics into digestible
+            insights, explore productivity strategies that actually work, and
+            share stories of personal growth from industry leaders.
+          </p>
+          <p class="mt-6 pb-10 text-[#aa9fb8]">
+            Join thousands of young professionals and tech enthusiasts who start
+            their day with TechWave.
+          </p>
+        </div>
+        <!-- review section -->
+        <div
+          class="grid grid-cols-2 gap-y-8 lg:grid-cols-4 justify-between justify-center items-center max-w-7xl mx-auto p-10 lg:p-32"
+        >
+          <div class="text-center">
+            <h1 class="text-[#00FF88] text-5xl font-extrabold">150K+</h1>
+            <p class="text-white mt-4">Monthly Listeners</p>
+          </div>
+          <div class="text-center">
+            <h1 class="text-[#00FF88] text-5xl font-extrabold">200+</h1>
+            <p class="text-white mt-4">Episodes Published</p>
+          </div>
+          <div class="text-center">
+            <h1 class="text-[#00FF88] text-5xl font-extrabold">4.9★</h1>
+            <p class="text-white mt-4">Average Rating</p>
+          </div>
+          <div class="text-center">
+            <h1 class="text-[#00FF88] text-5xl font-extrabold">50+</h1>
+            <p class="text-white mt-4">Industry Experts</p>
+          </div>
+        </div>
+      </section>
     
-</body>
+  </body>
 </html>
